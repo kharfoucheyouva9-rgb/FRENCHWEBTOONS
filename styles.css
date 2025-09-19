@@ -1,0 +1,7 @@
+*{box-sizing:border-box;font-family:Inter,Arial,Helvetica,sans-serif}
+body,html,#root{height:100%;margin:0}
+.app{max-width:900px;margin:0 auto;padding:12px}
+header{display:flex;justify-content:space-between;align-items:center}
+header h1{cursor:pointer}
+.card{border:1px solid #eee;padding:12px;margin:8px 0;border-radius:6px}
+img.episode{width:100%;height:auto;display:block}
